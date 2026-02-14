@@ -4,8 +4,8 @@ nlp = spacy.load(name="en_core_web_lg")
 
 
 def main():
-    doc1 = nlp("i like bananas")
-    doc2 = nlp("you love bananas")
+    doc1 = nlp("i like apples")
+    doc2 = nlp("you love oranges")
     print(doc2.similarity(doc1))
 
 
